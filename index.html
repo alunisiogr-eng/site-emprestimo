@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulação de Empréstimos</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(135deg, #0a3d62, #3c6382);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+.section {
+  margin-bottom: 40px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+button {
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background: #27ae60;
+  color: white;
+}
+
+.btn-whatsapp {
+  background: #25d366;
+  color: white;
+}
+
+.badge {
+  background: #27ae60;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.highlight {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+footer {
+  background: #0a3d62;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>💰 Crédito Rápido, Seguro e Sem Complicação</h1>
+  <p>Mais de 9 anos ajudando pessoas a conseguirem crédito com segurança</p>
+  <span class="badge">✔ Certificado BACEN</span>
+</header>
+
+<div class="container">
+
+<!-- SOBRE -->
+<div class="section card">
+  <h2>👤 Sobre mim</h2>
+  <p>
+    Sou formado em Administração e atuo há mais de <span class="highlight">9 anos no mercado financeiro</span>.
+    Já trabalhei como correspondente bancário, operador de caixa e auxiliar administrativo em ambiente integrado com lotérica.
+  </p>
+  <p>
+    Tenho experiência prática com <strong>empréstimos, abertura de contas e cartões</strong>,
+    sempre com atendimento direto ao público baseado em <span class="highlight">transparência, honestidade e confiança</span>.
+  </p>
+  <p>
+    Meu compromisso é te ajudar a conseguir crédito de forma <strong>segura, rápida e sem enrolação</strong>.
+  </p>
+  <button class="btn-primary">Ver certificações</button>
+</div>
+
+<!-- PROVA SOCIAL -->
+<div class="section card">
+  <h2>🔥 Por que escolher meu atendimento?</h2>
+  <ul>
+    <li>✔ Atendimento rápido e direto no WhatsApp</li>
+    <li>✔ Mais de 9 anos de experiência real</li>
+    <li>✔ Centenas de clientes atendidos</li>
+    <li>✔ Processo simples e sem burocracia</li>
+  </ul>
+</div>
+
+<!-- EMPRÉSTIMOS -->
+<div class="section">
+  <h2>💰 Escolha seu tipo de crédito</h2>
+
+  <div class="cards">
+
+    <!-- INSS -->
+    <div class="card">
+      <h3>📄 Consignado INSS</h3>
+      <p>✔ Juros baixos</p>
+      <p>✔ Desconto direto no benefício</p>
+      <p>✔ Parcelas longas</p>
+
+      <button class="btn-whatsapp"
+      onclick="whats('consignado INSS')">
+      Falar no WhatsApp
+      </button>
+    </div>
+
+    <!-- FGTS -->
+    <div class="card">
+      <h3>💳 Antecipação FGTS</h3>
+      <p>✔ Sem parcelas mensais</p>
+      <p>✔ Não compromete salário</p>
+      <p>✔ Liberação rápida</p>
+
+      <button class="btn-primary"
+      onclick="window.open('https://auto.v8sistema.com/7cfdab77-cb7d-411e-86b0-d0986b6e5bc7','_blank')">
+      Simular e Contratar
+      </button>
+
+      <button class="btn-whatsapp"
+      onclick="whats('FGTS')">
+      Falar no WhatsApp
+      </button>
+    </div>
+
+    <!-- CLT -->
+    <div class="card">
+      <h3>🏢 Empréstimo CLT</h3>
+      <p>✔ Para carteira assinada</p>
+      <p>✔ Aprovação rápida</p>
+      <p>✔ Condições facilitadas</p>
+
+      <button class="btn-primary"
+      onclick="window.open('https://v8-auto-clt-front.vercel.app/ad65485c-b535-42bd-8af7-82abc6444d84','_blank')">
+      Simular e Contratar
+      </button>
+
+      <button class="btn-whatsapp"
+      onclick="whats('CLT')">
+      Falar no WhatsApp
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<!-- URGÊNCIA -->
+<div class="section card">
+  <h2>⚠️ Atenção</h2>
+  <p>
+    As condições de crédito podem mudar a qualquer momento.
+    <strong>Faça sua simulação agora e garanta as melhores taxas disponíveis hoje.</strong>
+  </p>
+</div>
+
+</div>
+
+<footer>
+  <p>📱 WhatsApp: <a href="https://wa.me/5589994587148" style="color:white;">Clique aqui</a></p>
+  <p>📧 Email: alu-10@outlook.com</p>
+  <p>🔒 Atendimento seguro e transparente</p>
+</footer>
+
+<script>
+function whats(tipo){
+  let msg = encodeURIComponent("Olá, quero simular empréstimo " + tipo);
+  window.open("https://wa.me/5589994587148?text=" + msg, "_blank");
+}
+</script>
+
+</body>
+</html>
